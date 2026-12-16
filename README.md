@@ -10,7 +10,7 @@ Department of Computer Science, American International University-Bangladesh (AI
 
 | File | Content |
 |---|---|
-| `dengue_wpi_pipeline.ipynb` | Google Colab notebook. Cells 1-21 build the Water Persistence Index (WPI) from Sentinel-1 in Google Earth Engine, join climate and dengue data and run the statistical and machine-learning analyses. Cells 22-27 export the monthly WPI maps and run the deep-learning models (base CNN fusion, ablation, pretrained backbones, CNN+LSTM/BiLSTM, nested tuning, final comparison). |
+| `dengue_wpi_pipeline.ipynb` | Google Colab notebook. Cells 1-21 build the Water Persistence Index (WPI) from Sentinel-1 in Google Earth Engine, join climate and dengue data and run the statistical and machine-learning analyses. Cells 22-27 export the monthly WPI maps and run the deep-learning models (base CNN fusion, ablation, pretrained backbones, CNN+LSTM/BiLSTM, nested tuning, final comparison); cell 29 runs the nested tuning of CNN+LSTM and CNN+BiLSTM. |
 | `dhaka_multimodal_monthly.csv` | Monthly table, 2019-2025: city WPI, persistently waterlogged area (PWA), total wet area (TWA), Sentinel-2 water fraction, rainfall, temperature, humidity and dengue admissions (2022-2025). |
 | `dengue_dhaka_monthly.csv` | Monthly dengue admissions for Dhaka division (year, month, cases), summed from the daily Kaggle file below. |
 | `wpi_monthly.npy` | Monthly WPI maps on a 100 m grid, shape [84, 270, 179], NumPy float32, January 2019 to December 2025. |
@@ -32,7 +32,7 @@ Study area: 90.33-90.50 E, 23.66-23.90 N (Dhaka). Period: 2019-2025.
 1. Open `dengue_wpi_pipeline.ipynb` in Google Colab and choose a GPU runtime (needed for cells 23-27).
 2. In cell 1, set `GEE_PROJECT` to your own Google Earth Engine project.
 3. Run cells 1-10. Cell 9 asks for `dengue_dhaka_monthly.csv`.
-4. Run cells 11-21 for the statistical results and cells 22-27 for the deep-learning results.
+4. Run cells 11-21 for the statistical results and cells 22-27 for the deep-learning results. For cell 29 (about 1.5 hours on a T4), run cells 1, 2, 22 and 23 first.
 
 ## Data sources
 
