@@ -39,7 +39,7 @@ Study area: 90.33-90.50 E, 23.66-23.90 N (Dhaka). Period: 2019-2025.
 ## Environment
 
 - Platform: Google Colab, Python 3.13.18, Linux x86_64.
-- Hardware: cells 1-22 and 30 run on a standard Colab CPU runtime; the deep-learning cells 23-29 were run on an NVIDIA T4 GPU (Colab runtime "T4 GPU"). Cell 23 (five seeds) takes about 1.5 hours on the T4.
+- Hardware: cells 1-22 and 30 run on a standard Colab CPU runtime; the deep-learning cells 23-29 were run on an NVIDIA T4 GPU (Colab runtime "T4 GPU"). Cell 29 (nested tuning of the recurrent models) took about 1.5 hours on the T4.
 - Package versions (recorded by cell 30, see `requirements.txt`): earthengine-api 1.7.55, numpy 2.4.6, pandas 2.2.3, scipy 1.16.3, matplotlib 3.10.0, statsmodels 0.15.0, scikit-learn 1.6.1, xgboost 3.4.1, shap 0.54.1, torch 2.14.1, torchvision 0.29.1.
 - Random seeds: deep-learning results are the mean and SD over seeds 0-4; XGBoost and random forest use random_state = 42.
 
@@ -58,14 +58,15 @@ Paper numbering follows the current draft. Every number in the text is a LaTeX m
 | Figure 7 | RMSE of all models | 27, 29, 30 | `fig10_model_comparison.png` |
 | Figure 8 | Getis-Ord Gi* hotspots | 11 | `fig9_hotspots.png` |
 | Figure 9 | Sentinel-1 vs Sentinel-2 agreement | 18 | `fig8_s1_s2_agreement.png` |
-| Table 1 | Data sources | (text in the paper) | - |
-| Table 2 | Descriptive statistics | 19 | `tab_descriptive.tex` |
-| Table 3 | Negative binomial models | 15 | `tab_nb_model.tex` |
-| Table 4 | XGBoost and random forest (LOYO) | 17 | `tab_ml.tex` |
-| Table 5 | Comparison of all models | 27, 29 | `model_comparison.csv`, `dl_results.csv` |
-| Table 6 | Deep-learning ablation | 24 | `tab_dl_ablation.tex` |
-| Table 7 | Threshold sensitivity | 18 | `tab_sensitivity.tex` |
-| Section 3.8 / Table 5 | Tuning choices of CNN+LSTM and CNN+BiLSTM | 29 | `dl_tuning_choices_rnn.csv` |
+| Table 1 | Comparison with related studies | (literature, Section 2) | - |
+| Table 2 | Data sources | (text in the paper) | - |
+| Table 3 | Descriptive statistics | 19 | `tab_descriptive.tex` |
+| Table 4 | Negative binomial models | 15 | `tab_nb_model.tex` |
+| Table 5 | XGBoost and random forest (LOYO) | 17 | `tab_ml.tex` |
+| Table 6 | Comparison of all models | 27, 29 | `model_comparison.csv`, `dl_results.csv` |
+| Table 7 | Deep-learning ablation | 24 | `tab_dl_ablation.tex` |
+| Table 8 | Threshold sensitivity | 18 | `tab_sensitivity.tex` |
+| Section 3.8 / Table 6 | Tuning choices of CNN+LSTM and CNN+BiLSTM | 29 | `dl_tuning_choices_rnn.csv` |
 
 Cell 29 was run in a separate GPU session; its printed output is not saved in the notebook, but its results are saved in `dl_results.csv` and `dl_tuning_choices_rnn.csv`.
 
