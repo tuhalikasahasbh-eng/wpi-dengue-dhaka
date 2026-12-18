@@ -10,7 +10,7 @@ Department of Computer Science, American International University-Bangladesh (AI
 
 | File | Content |
 |---|---|
-| `dengue_wpi_pipeline.ipynb` | Google Colab notebook. Cells 1-21 build the Water Persistence Index (WPI) from Sentinel-1 in Google Earth Engine, join climate and dengue data and run the statistical and machine-learning analyses. Cells 22-27 export the monthly WPI maps and run the deep-learning models (base CNN fusion, ablation, pretrained backbones, CNN+LSTM/BiLSTM, nested tuning, final comparison); cell 29 runs the nested tuning of CNN+LSTM and CNN+BiLSTM; cell 30 records package versions and redraws Figure 7. |
+| `dengue_wpi_pipeline.ipynb` | Google Colab notebook. Cells 1-21 build the Water Persistence Index (WPI) from Sentinel-1 in Google Earth Engine, join climate and dengue data and run the statistical and machine-learning analyses. Cells 22-27 export the monthly WPI maps and run the deep-learning models (base CNN fusion, ablation, pretrained backbones, CNN+LSTM/BiLSTM, nested tuning, final comparison); cell 29 runs the nested tuning of CNN+LSTM and CNN+BiLSTM; cell 30 records package versions and redraws Figure 7; cell 31 redraws Figure 1 with the deep-learning branch. |
 | `dhaka_multimodal_monthly.csv` | Monthly table, 2019-2025: city WPI, persistently waterlogged area (PWA), total wet area (TWA), Sentinel-2 water fraction, rainfall, temperature, humidity and dengue admissions (2022-2025). |
 | `dengue_dhaka_monthly.csv` | Monthly dengue admissions for Dhaka division (year, month, cases), summed from the daily Kaggle file below. |
 | `wpi_monthly.npy` | Monthly WPI maps on a 100 m grid, shape [84, 270, 179], NumPy float32, January 2019 to December 2025. |
@@ -49,7 +49,7 @@ Paper numbering follows the current draft. Every number in the text is a LaTeX m
 
 | Paper item | Content | Notebook cell | Output file |
 |---|---|---|---|
-| Figure 1 | Workflow | 12 | `fig2_workflow.png` |
+| Figure 1 | Workflow (with the deep-learning branch) | 31 (first version: 12) | `fig2_workflow.png` |
 | Figure 2 | Study area | 11 | `fig1_study_area.png` |
 | Figure 3 | Monsoon WPI maps per year | 11 | `fig3_wpi_maps.png` |
 | Figure 4 | Monthly dengue, WPI and rainfall series | 13 | `fig4_timeseries.png` |
