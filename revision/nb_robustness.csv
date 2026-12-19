@@ -1,0 +1,7 @@
+spec,n,IRR,lo,hi,p,AIC
+"Full model (lag 1, AR, year effects)",45,0.599,0.188,1.907,0.386,719.72
+Without year effects,45,0.525,0.182,1.512,0.233,716.839
+Without AR term,45,0.479,0.082,2.791,0.413,755.946
+Without AR term and year effects,45,0.06,0.014,0.262,0.0,762.41
+Leave 2023 out,33,2.176,0.652,7.261,0.206,495.837
+Distributed lag 0-2 (cumulative),45,0.613,0.098,3.843,0.601,725.445
